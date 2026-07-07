@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Post - Blog Platform</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav>
+  <div><a href="index.html"><strong>Blog Platform</strong></a></div>
+  <div class="nav-right" id="nav-right"></div>
+</nav>
+
+<div class="container">
+  <article id="post-detail" class="detail-card status">Loading post...</article>
+
+  <section class="panel">
+    <h2>Comments</h2>
+    <div id="comments-list" class="comment-list"></div>
+
+    <div id="comment-form-wrapper" style="margin-top:16px;">
+      <!-- filled in by post.js: comment form if logged in, or a login prompt -->
+    </div>
+  </section>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/post.js"></script>
+</body>
+</html>

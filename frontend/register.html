@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Register - Blog Platform</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav>
+  <div><a href="index.html"><strong>Blog Platform</strong></a></div>
+  <div class="nav-right" id="nav-right"></div>
+</nav>
+
+<div class="container">
+  <section class="auth-panel">
+    <p class="eyebrow">Join the platform</p>
+    <h1>Create an account</h1>
+    <p class="help-text">Pick a username, verify your email, and start publishing.</p>
+    <form id="register-form">
+      <div>
+        <label>Username</label>
+        <input type="text" name="username" autocomplete="username" required />
+      </div>
+      <div>
+        <label>Email</label>
+        <input type="email" name="email" autocomplete="email" required />
+      </div>
+      <div>
+        <label>Password</label>
+        <input type="password" name="password" autocomplete="new-password" required minlength="6" />
+      </div>
+      <button type="submit">Register</button>
+      <p id="status" class="status" aria-live="polite"></p>
+    </form>
+    <p class="help-text">Already have an account? <a class="muted-link" href="login.html">Login here</a></p>
+  </section>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

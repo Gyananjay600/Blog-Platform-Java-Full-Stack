@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Blog Platform</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav>
+  <div><a href="index.html"><strong>Blog Platform</strong></a></div>
+  <div class="nav-right" id="nav-right"></div>
+</nav>
+
+<main class="container">
+  <section class="hero">
+    <p class="eyebrow">Community publishing</p>
+    <div class="hero-grid">
+      <div>
+        <h1>Read, write, and share clear ideas.</h1>
+        <p>A focused blog workspace for posts and comments, tuned for quick publishing and smooth reading on any screen.</p>
+        <div class="hero-actions">
+          <a class="button-link" href="create-post.html">Write a post</a>
+          <a class="button-link secondary" href="#posts-list">Browse posts</a>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <strong id="post-count">0</strong>
+          <span>Published posts</span>
+        </div>
+        <div class="stat">
+          <strong>Fast</strong>
+          <span>Responsive cards, clear states, and immediate feedback</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="toolbar" aria-label="Post controls">
+    <div>
+      <h2>All posts</h2>
+      <p class="help-text">Search the feed to narrow results without leaving the page.</p>
+    </div>
+    <div class="search">
+      <label for="post-search">Search posts</label>
+      <input id="post-search" type="search" placeholder="Search by title, author, or content" />
+    </div>
+  </section>
+
+  <div id="posts-list" class="card-grid status">Loading posts...</div>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

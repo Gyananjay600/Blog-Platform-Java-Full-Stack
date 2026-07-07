@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title id="page-title">New Post - Blog Platform</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav>
+  <div><a href="index.html"><strong>Blog Platform</strong></a></div>
+  <div class="nav-right" id="nav-right"></div>
+</nav>
+
+<div class="container">
+  <section class="panel">
+    <p class="eyebrow">Publishing</p>
+    <h1 id="form-heading">Write a new post</h1>
+    <p class="help-text">Share something useful. You can also edit an existing post from this same form.</p>
+    <form id="post-form">
+      <div>
+        <label>Title</label>
+        <input type="text" name="title" required maxlength="140" />
+      </div>
+      <div>
+        <label>Content</label>
+        <textarea name="content" rows="10" required maxlength="8000"></textarea>
+      </div>
+      <button type="submit" id="submit-btn">Publish</button>
+      <p id="status" class="status" aria-live="polite"></p>
+    </form>
+  </section>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/create-post.js"></script>
+</body>
+</html>
